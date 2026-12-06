@@ -1,0 +1,42 @@
+Email Notification Scheduler
+
+Programming Language: Python 3.10+
+Frontend: Tkinter Desktop GUI
+Database: SQLite
+Email Delivery: SMTP with TLS/SSL
+External Python Libraries: None required
+
+Software features
+- Schedule emails: Choose recipients, subjects, messages, dates, and delivery times.
+- Automatic delivery: Send scheduled emails when their due time arrives.
+- Recurring notifications: Schedule daily, weekly, or monthly reminders.
+- Multiple recipients: Send one notification to several email addresses.
+- SMTP configuration: Support Gmail, Outlook, business email, and compatible SMTP servers.
+- Test email: Verify your SMTP settings before scheduling.
+- Email dashboard: View pending, sent, failed, and cancelled notifications.
+- Edit and cancel: Modify or cancel notifications that have not been sent.
+- Retry failed emails: Retry delivery when an SMTP or network error occurs.
+- SQLite storage: Save schedules and delivery history locally.
+- CSV export: Export notification history.
+- Secure credentials: Read SMTP passwords from environment variables rather than storing them in the database.
+
+
+How to install and run
+Step 1: Download and extract the ZIP file.
+Step 2: Open PowerShell in the extracted folder.
+Step 3: Configure your SMTP account. For example, with Gmail:
+powershell
+$env:SMTP_HOST="smtp.gmail.com"
+$env:SMTP_PORT="587"
+$env:SMTP_SECURITY="starttls"
+$env:SMTP_USER="your-email@gmail.com"
+$env:SMTP_PASSWORD="your-app-password"
+$env:SMTP_FROM="your-email@gmail.com"
+
+Step 4: Launch the application:
+powershell
+python email_notification_scheduler.py
+
+Step 5: Click Test SMTP to verify your email configuration.
+Step 6: Open Compose / Edit, enter the recipient, subject, message, delivery date, and recurrence.
+Step 7: Save the notification and click Start to activate the scheduler.
